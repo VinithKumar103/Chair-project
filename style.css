@@ -1,0 +1,129 @@
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    width: 100%;
+    height: 100vh;
+}
+
+header{
+    width: 100%;
+    min-height: 20px;
+}
+
+.tittle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%);
+    transition: transform .5s;
+}
+
+.tittle .head{
+    font-size: 20px;
+    font-weight: 500;
+    margin:35px;
+    display: flex;
+    margin-left: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.tittle box-icon{
+    margin-left:800px;
+    
+}
+
+.tittle span{
+    margin-right: 230px;
+    background-color:brown;
+    color: #fbc2eb;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.tittle span:hover{
+    color: brown;
+    background-color: #fbc2eb;
+}
+
+.listproduct{
+    width: 150px;
+    min-height: 150px;
+    display: flex;
+    grid-template-columns: repeat(4 ,1fr);
+    margin: 100px;
+    border-radius: 10px;
+    gap: 10px;
+    
+}
+
+.head{
+    width: 500px;
+    color: rgb(102, 0, 122)
+    
+}
+box-icon{
+  width: 150px;
+  height: 150px;
+}
+
+.listproduct img{
+    height: 150px;
+    width: 150px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.listproduct h2{
+   font-size: 15px;
+   font-weight: 500;
+    margin-top:10px ;
+}
+
+.listproduct .price{
+    text-align: center;
+     margin-top:10px ;
+}
+
+.listproduct .add-cart{
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20%;
+    margin-left: 20px;
+    color: black;
+    background-color:hsl(177, 70%, 75%);
+    border: none;
+    border: 1px solid rosybrown;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+h2{
+    margin-left: 30px;
+}
+.listproduct .add-cart:hover{
+  background-color:hsl(177, 70%, 85%);
+}
+
+.listproduct{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 90px;
+    margin-left: 350px;
+    
+}
+
+.listproduct img{
+background-color: rosybrown;
+}
+
+
